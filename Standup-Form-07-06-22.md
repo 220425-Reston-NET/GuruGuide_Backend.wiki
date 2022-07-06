@@ -2,33 +2,33 @@
 
 What is done yesterday?
 
-Still working on the frontend react page going to be working on implementing The UI mockups
+- Still working on the frontend react page going to be working on implementing The UI mockups
 
 What they are going to do today?
 
-going to be working on implementing The UI mockups
+- going to be working on implementing The UI mockups
 
 What problems/blockers they had?
 
-none
+- none
 
 Escalation
 
-None
+- None
 
 # Charlene Crespo 
 
 What is done yesterday?
 
-Study for interview
+- Study for interview
 
 What they are going to do today
 
-Study for interview
+- Study for interview
 
 What problems/blockers they had
 
-none
+- none
 
 Escalation
 
@@ -38,20 +38,21 @@ none
 
 What is done yesterday?
  
-Started login page for react
+- Started login page for react
 
 What they are going to do today
 
-Search feature for project
+- Search feature for project
 
 What problems/blockers they had 
-Integrating project
+
+- Integrating project
 
 Escalation
 
 What problems/blockers they had?
 
-Was a few error codes in React project
+- Was a few error codes in React project
 
 
 Escalation?
