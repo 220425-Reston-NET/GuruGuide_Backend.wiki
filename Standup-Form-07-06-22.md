@@ -59,17 +59,20 @@ Escalation?
 # Maaz Umer
 
 What is done yesterday?
-I created the models BL DL and API for customer and Appointments.
+
+- Fixed an issue with coaches and sql connection
 
 What they are going to do today?
 
-Make sql database for the project 
+- Work on multiple search features 
 
 What problems/blockers they had?
 
-Nothing so far
+- when added coaches data through swagger it was giving unhandled exception, but I fixed it by truncating the table and removing the previous list. 
 
 Escalation
+
+None
 
 # Troy Crawford
 
