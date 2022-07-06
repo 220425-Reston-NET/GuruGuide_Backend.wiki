@@ -16,23 +16,23 @@ Escalation
 
 None
 
-# Charlene Crespo | She went to an Interview Today so She's N/A
+# Charlene Crespo 
 
 What is done yesterday?
 
-Reviewed P3 Requirements
+Study for interview
 
+What they are going to do today
 
-What they are going to do today?
-Implement back-end functionality for appointments
+Study for interview
 
-What problems/blockers they had?
+What problems/blockers they had
 
-None
+none
 
-Escalation?
+Escalation
 
-None
+none
 
 # Steven Gray
 
